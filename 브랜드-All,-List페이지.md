@@ -85,6 +85,7 @@ public class BoardService {
 ***
 
 ### ✔️ 브랜드 상세페이지
+● 브랜드의 제품들을 모두 보여줌
 
 ### 💻 code
 
