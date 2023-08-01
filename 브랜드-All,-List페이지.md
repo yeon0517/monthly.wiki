@@ -68,7 +68,7 @@ public class BoardService {
 </details>
 
 
-### 💻 View
+### 📷 View
 
 <details>
   <summary>Brand</summary>
@@ -138,7 +138,7 @@ public class BoardService {
 </div>
 </details>
 
-### 💻 View
+### 📷 View
 
 <details>
   <summary>BrandDetail</summary>
