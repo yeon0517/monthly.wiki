@@ -119,6 +119,24 @@ public class BoardService {
 </details>
 
 
+<details>
+  <summary>BrandDetailMapper.xml</summary>
+ <div markdown="">
+
+````java
+    <select id="brandDetail" resultType="productFileVo" parameterType="long">
+        SELECT MB.BRAND_NAME, MB.BRAND_CONTENTS, MBF.BRAND_FILE_UPLOAD_PATH, MBF.BRAND_FILE_UUID, MBF.BRAND_FILE_NAME,MBF.BRAND_NUMBER
+        FROM MONTHLY_BRAND MB
+                 JOIN MONTHLY_BRAND_FILE MBF ON MB.BRAND_NUMBER = MBF.BRAND_NUMBER
+        WHERE MBF.BRAND_FILE_SIZE LIKE '%long%'
+          AND MB.BRAND_NUMBER =#{brandNumber}
+    </select>
+
+````
+
+</div>
+</details>
+
 ### 💻 View
 
 <details>
